@@ -5,6 +5,7 @@ This wiki contains design decisions on the work done on the code base which was 
 ------
 ### Breaking changes
 * `System.Data.Linq.SqlClient.SqlMethods` has been moved to namespace `System.Data.Linq.DbEngines.SqlServer.SqlMethods`
+* `System.Data.Linq.SqlClient.SqlHelpers` has been moved to the namespace `System.Data.Linq.DbEngines.SqlServer.SqlHelpers`
 
 ------
 ### New Features in Linq to Sql 2, compared to the vanilla Linq to Sql, shipped in .NET:
